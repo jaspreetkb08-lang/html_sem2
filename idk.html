@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Shop</title>
+
+    <style>
+        /* 1. Basic Page Look */
+        body {
+            background: linear-gradient(to right, #f8fafc, #e2e8f0);
+            text-align: center;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* 2. The Title */
+        .shop-title {
+            color: #1e293b;
+            margin-top: 60px;
+            font-size: 36px;
+            letter-spacing: 1px;
+        }
+
+        /* 3. The Product Box */
+        .product {
+            background-color: white;
+            width: 280px;
+            margin: 40px auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .product:hover {
+            transform: translateY(-8px);
+        }
+
+        .product h2 {
+            margin: 10px 0;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: #16a34a;
+            margin-bottom: 15px;
+        }
+
+        /* 4. Button */
+        button {
+            background: linear-gradient(135deg, #22c55e, #16a34a);
+            color: white;
+            padding: 12px 18px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #16a34a, #15803d);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 class="shop-title">My Online Shop</h1>
+
+    <div class="product">
+        <h2>Cool Headphones</h2>
+        <p class="price">₹1999</p>
+        <button>Buy Now</button>
+    </div>
+
+</body>
+</html>

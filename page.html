@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<style>
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #eee;
+}
+
+/* NAVBAR */
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background:  ;
+  border-bottom: 2px solid #b30000;
+  z-index: 1000;
+}
+#navbar table {
+  width: 100%;
+}
+#navbar td {
+  padding: 12px;
+  text-align: center;
+}
+#navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+#navbar a:hover {
+  color: #b30000;
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 20px 40px 20px;
+  min-height: 100vh;
+}
+#home {
+  background: #050505;
+  text-align: center;
+}
+#home h1 {
+  color: #b30000;
+  font-size: 42px;
+}
+#home p {
+  max-width: 600px;
+  margin: 20px auto;
+  font-size: 18px;
+}
+
+/* PORTFOLIO */
+#portfolio {
+  background: #080808;
+}
+.gallery {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.thumb {
+  width: 33.33%;
+  float: left;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.thumb img {
+  width: 100%;
+  border: 2px solid #b30000;
+}
+.clearfix {
+  clear: both;
+}
+
+/* CONTACT */
+#contact {
+  background: #050505;
+}
+.form-box {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  border: 2px solid #b30000;
+  padding: 20px;
+  background: #000;
+}
+.form-box table {
+  width: 100%;
+}
+.form-box td {
+  padding: 8px;
+}
+.form-box input,
+.form-box textarea {
+  width: 100%;
+  padding: 8px;
+  background: #111;
+  border: 1px solid #444;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+.form-box input:hover,
+.form-box textarea:hover {
+  border-color: #b30000;
+}
+.form-box button {
+  width: 100%;
+  padding: 10px;
+  background: #b30000;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+.form-box button:hover {
+  background: #ff0000;
+}
+
+/* FOOTER */
+footer {
+  background: #000;
+  color: #777;
+  text-align: center;
+  padding: 15px;
+  border-top: 2px solid #b30000;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .thumb {
+    width: 100%;
+  }
+  #home h1 {
+    font-size: 32px;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div id="navbar">
+  <table>
+    <tr>
+      <td><a href="#home">Home</a></td>
+      <td><a href="#portfolio">Portfolio</a></td>
+      <td><a href="#contact">Contact</a></td>
+    </tr>
+  </table>
+</div>
+
+<!-- HOME -->
+<div id="home" class="section">
+  <h1>Portfolio</h1>
+  <p>
+    I am a passionate creator focused on building clean, bold, and timeless digital experiences.
+    This portfolio showcases my selected projects, skills, and creative vision.
+  </p>
+</div>
+
+<!-- PORTFOLIO -->
+<div id="portfolio" class="section">
+  <h2 style="color:#b30000;text-align:center;">My Work</h2>
+  <div class="gallery">
+    <div class="thumb"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%23222'/><text x='50%' y='50%' fill='red' font-size='30' text-anchor='middle' dominant-baseline='middle'>Project 1</text></svg>" alt="Project 1"></div>
+    <div class="thumb"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%23222'/><text x='50%' y='50%' fill='red' font-size='30' text-anchor='middle' dominant-baseline='middle'>Project 2</text></svg>" alt="Project 2"></div>
+    <div class="thumb"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%23222'/><text x='50%' y='50%' fill='red' font-size='30' text-anchor='middle' dominant-baseline='middle'>Project 3</text></svg>" alt="Project 3"></div>
+    <div class="thumb"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%23222'/><text x='50%' y='50%' fill='red' font-size='30' text-anchor='middle' dominant-baseline='middle'>Project 4</text></svg>" alt="Project 4"></div>
+    <div class="thumb"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%23222'/><text x='50%' y='50%' fill='red' font-size='30' text-anchor='middle' dominant-baseline='middle'>Project 5</text></svg>" alt="Project 5"></div>
+    <div class="thumb"><img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='300'><rect width='100%' height='100%' fill='%23222'/><text x='50%' y='50%' fill='red' font-size='30' text-anchor='middle' dominant-baseline='middle'>Project 6</text></svg>" alt="Project 6"></div>
+    <div class="clearfix"></div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="section">
+  <h2 style="color:#b30000;text-align:center;">Contact Me</h2>
+  <div class="form-box">
+    <form method="POST" action="#">
+      <table>
+        <tr>
+          <td><input type="text" name="name" placeholder="Your Name" required></td>
+        </tr>
+        <tr>
+          <td><input type="email" name="email" placeholder="Your Email" required></td>
+        </tr>
+        <tr>
+          <td><textarea name="message" rows="5" placeholder="Your Message" required></textarea></td>
+        </tr>
+        <tr>
+          <td><button type="submit">Send Message</button></td>
+        </tr>
+      </table>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  ©️ 2026 Jaspreet
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+h1 {
+  color: midnightblue;
+  font-size: 80px;
+}
+
+p {
+  font-size: 18px;
+}
+
+body {
+  background-color: skyblue;
+}
+
+.highlight{
+    font-size: 30px;
+    color: darkred;
+}
